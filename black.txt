@@ -1,6 +1,5 @@
 .16clouds.com
 .backname.io
-.best-domain.ir
 .dyn.tcadmin.net
 .hentaied-videos.com
 .nip.io
@@ -367,7 +366,6 @@
 1445568244.rsc.cdn77.org
 1449415132.rsc.cdn77.org
 1456.org
-147258.uk
 1477526926.rsc.cdn77.org
 148.theartieschaffer.com
 1481761023.rsc.cdn77.org
@@ -811,6 +809,7 @@
 3.11i.eu
 3.computerne.com
 3.local-dns.noridev.moe
+3.theartieschaffer.com
 3.thetravelingtourguide.com
 30.baumgardner.us
 302verify.com
@@ -968,6 +967,7 @@
 4thunter.net
 4unblock.co.cc
 4vtw3ktojjadh0xlr.online
+4x4.subaru-volga.com
 4x4x4.co.cc
 4x8.org
 4xfaster.tk
@@ -1072,6 +1072,8 @@
 65-109-112-222.plesk.page
 65-109-112-222.sslip.io
 65-109-112-222.traefik.me
+65-109-177-13.sslip.io
+65-109-191-243.sslip.io
 66-23-193-126.backname.io
 66-23-193-126.plesk.page
 66-23-193-126.traefik.me
@@ -1221,7 +1223,6 @@
 8f19246a8b2b8b9bf42d63d919f06bb0ece902da.com
 8hj.org
 8hujmi.csb.app
-8j.nm.dor.pd.dp.setado.ir
 8me.info
 8mgtar.co.cc
 8ml.info
@@ -1265,6 +1266,7 @@
 92fb0f698843648d5b6a5a7c754055e5.top
 935a0c6f55dc46d2dcf2522c4d8bd546.top
 93a072e45efecc43f4660d0022a9d78fb5267b27.com
+94.theartieschaffer.com
 95528a953a2a9676d2341b62f9cd07247635518b.com
 959818.xyz
 95av.com
@@ -2067,7 +2069,6 @@ adguard.shutgaming.net
 adguard.shuting.idv.tw
 adguard.sixxi.de
 adguard.spaceindex.net
-adguard.spankula.xyz
 adguard.spyrisk.fr
 adguard.sre.ovh
 adguard.sscw.win
@@ -2496,7 +2497,6 @@ akf.co.in
 akhilkalwakurthy.dyndns.org
 akibaforex.co.cc
 akie.info
-akiliosh.laniva.ir
 akkclo11.com
 akkcloud.com
 akkcloud.net
@@ -3259,6 +3259,7 @@ aproxy.net
 aproxysite.com
 aproxyz.com
 aptforex.co.cc
+aptupdate.appnormoor.info
 aptupdate.appnormoor.online
 aptutorfinder.com
 aptvpn.org
@@ -3280,6 +3281,7 @@ ar7.org
 arab.is.goated.teamradicus.com
 arabdc.com
 aracena.info
+aradan.pushinero.info
 araforex.cz.cc
 aragonez.co.cc
 arandomproxy.com
@@ -3377,6 +3379,7 @@ arroundaway-hole.co.cc
 arrow.clean.abrdns.com
 arrowproxy.com
 arsenelesueur.fr
+arshia.4-44-4.ir
 art-class-omg.vercel.app
 artclass.lol
 artclass.site
@@ -3590,6 +3593,7 @@ aurgh.com
 auronsvr.site
 auronvpn.com
 auronvpn.site
+aurora.paperteapot.com
 aurora.velvetoak.work
 aurorajiasu.com
 auroraproxy.co.cc
@@ -3637,6 +3641,7 @@ autospeedproxy.co.cc
 autosurfer.co.cc
 autotksuranceip.tk
 autotksurances.tk
+autumn.sorrelbay.xyz
 autumnbreeze.co
 autumnproxy.co.cc
 auu.homes
@@ -3646,14 +3651,13 @@ auugh.com
 auxo.info
 auxometer.biretta.cloud-ip.cc
 av-proxy.co.cc
-ava.goooalir.co.uk
 avaaaal.ir
 available-domains-detection-ayucloud.pages.dev
 availableweb.co.cc
 avambee.cz.cc
-avangard.pareporeh.info
 avanquestusa.com
 avarikoteo.co.cc
+avataro.8keymond.site
 avatunnel.co.cc
 aveekay.ddns.net
 avenue2.info
@@ -3975,6 +3979,7 @@ basis-full-day.co.cc
 basit.work
 basketballhero.com
 basketnowz.co.cc
+bastani.mikhay.co.uk
 basterds.co.cc
 bastlipv.com
 bastnet.co
@@ -3982,6 +3987,7 @@ batcavenetwork.com
 batch.today
 bathshop.ir
 bating.karrozzin.cloud-ip.cc
+batlle.mipysq.ir
 batlonty.co.cc
 batool.info
 batshitcrazy.ddns.net
@@ -4025,7 +4031,6 @@ bc3.net
 bcloudv.com
 bcohqwqmvyioqg.xyz
 bcsmts.com
-bct6.bogod.ir
 bcuforex.co.cc
 bd-assets.com
 bd2b0c9e.intermath.pages.dev
@@ -4183,7 +4188,6 @@ behbehbeh.co.cc
 beherb.xyz
 behind-underface.co.cc
 behrtio.gq
-behtarin.goooalir.co.uk
 bei01.dnscry.pt
 beibei.cloud
 beibeicloud.shop
@@ -4444,9 +4448,7 @@ bestnord.com
 bestnpv.com
 besto2.com
 bestofhide.co.cc
-bestofproxy.com
 bestonion.net
-bestonlineproxy.com
 bestonlineproxy.info
 bestorigin.net
 bestovercooked.com
@@ -4463,7 +4465,6 @@ bestproxy-health.co.cc
 bestproxy.biz
 bestproxy.com
 bestproxy.info
-bestproxy.tld.cc
 bestproxy4you.blogspot.com
 bestproxyever.co.cc
 bestproxylist.net
@@ -4492,8 +4493,6 @@ bestrug.co.cc
 bestrustapp.com
 bestrusuo.com
 bestsafetyvpn.com
-bestscience.info
-bestsecret.info
 bestsecuredloans.cz.cc
 bestserverproxy.co.cc
 bestservers.org
@@ -4502,7 +4501,6 @@ bestshandian.com
 bestshanyang.com
 bestshendeng.com
 bestshouyou.com
-bestsimple.info
 bestsitedomain.co.cc
 bestskyblue.com
 bestskyline.net
@@ -4524,17 +4522,13 @@ besttangbure.com
 besttik-tok.com
 besttimego.com
 besttop10app.com
-besttry.info
 besttuoniao.com
 bestturbo.net
 besttwgame.com
-besttwitch.net
 bestukvpn.com
 bestunblock.cn
-bestunblocksites.info
 bestunblockwebsites.info
 bestuplay.com
-bestuse.ga
 bestuse.info
 bestusgame.net
 bestveee.com
@@ -4626,6 +4620,7 @@ bh.wael.name
 bhalala.co.cc
 bhcci.cn
 bhejcsfbhd.ipv64.net
+bhghhfhgffghfjh.152-53-136-204.plesk.page
 bhjxdrxfc.ipv64.net
 bhkdk.cn
 bholder.co.cc
@@ -4636,6 +4631,7 @@ bhuibv.ipv64.net
 bhuntsports.com
 bhuosr.ipv64.net
 bhx2.com
+bia.hastim.co.uk
 biamonti.com
 biao.us
 biba.ydns.eu
@@ -4697,6 +4693,7 @@ bilitforex.co.cc
 billandted.info
 bilu.info
 bimboe.info
+bimeh.my-moon.co.uk
 bimhost.com
 binary.fibersurf.co.cc
 binary.futureisonline.co.cc
@@ -5168,6 +5165,7 @@ boredwebsite.com
 borisov.page
 born-to-break.co.cc
 borntoschool.co.cc
+boro.poolaki.co.uk
 boro2.glwb.info
 borr.info
 bosen.co.cc
@@ -5480,6 +5478,7 @@ buc-m2.illmods.com
 bucheli.synology.me
 buddyhacker.com
 budih.cn
+budik.cn
 budil.cn
 budiq.cn
 budis.cn
@@ -6076,6 +6075,7 @@ ccadguard.dynu.net
 ccant.com
 ccave.com
 ccavea.com
+ccc.horizon555.co.uk
 ccdns.services
 ccinternet.co.tv
 ccno.info
@@ -6122,7 +6122,6 @@ cdnaccelerate.site
 cdnaccelerate.space
 cdnaccelerate.xyz
 cdnbaolixiong.top
-cdnbarrel.org
 cdnbb.space
 cdnbityun.top
 cdnboost.me
@@ -6133,7 +6132,6 @@ cdncave.top
 cdnchangjinglu.top
 cdnchunqiu.top
 cdncoast.com
-cdncove.com
 cdndotu.top
 cdnexpress.art
 cdnexpress.live
@@ -6290,6 +6288,7 @@ chasa.pages.dev
 chasenbc.net
 chat-sohbet.com
 chat.appnormoor.info
+chat.appnormoor.online
 chatal.net
 chatchut.com
 chatgptpro.host
@@ -6688,10 +6687,10 @@ clouduhtpv.info
 cloudupco.com
 cloudvpn.ai
 clove-proxxvpndes.tk
-clover.lite64.xyz
 clownforex.co.cc
 clsc.info
 clsproxy.com
+clubsurfer.com
 clubsv.duckdns.org
 cluenowmania.co.cc
 cluforex.co.cc
@@ -8027,6 +8026,7 @@ dappy.info
 dare-share.com
 dari.info
 dark-proxy.ru
+dark2.qavi-13.co.uk
 darkangelvpns.xyz
 darkbluesky.co.cc
 darkbookfree.co.cc
@@ -8458,7 +8458,6 @@ differentip.com
 dify.calilnegociosimobiliarios.shop
 digfast.co.cc
 diggingtunnels.com
-digi.golgoli2.co.uk
 digibitdesign.com
 digimanual.com
 digiproxy.co.cc
@@ -8592,7 +8591,6 @@ dk414pzm.com
 dkml0eja6w4gn.cloudfront.net
 dksqgior.buzz
 dkuforex.co.cc
-dl.aapks.app
 dl.am
 dl.linux-orggv.co.uk
 dl0fwctoh1nme.cloudfront.net
@@ -8999,11 +8997,9 @@ dns.edgeworkssystems.ca
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
-dns.ele.xyz
 dns.electrotm.org
 dns.elemental.software
 dns.elhabhab.com
-dns.eliv.co.kr
 dns.eliv.kr
 dns.emiliyan.com
 dns.energized.pro
@@ -10366,6 +10362,7 @@ dojianguo.com
 dojifeng.com
 dojikuai.com
 dokaebi.co.cc
+dokhtar.nanaz.co.uk
 dokoala.net
 dokuaigou.com
 dokuailian.com
@@ -11275,7 +11272,6 @@ edgehub.fyi
 edgenet.tk
 edgeonly.co.cc
 edgeproxy.net
-edgespindle.org
 edgevpn.help
 edgex.trafficmanager.net
 edgy-dns.com
@@ -11323,7 +11319,6 @@ edustatlab.com
 eduwing.org
 edwlrzyd.com
 ee-tll.doh.sb
-ee11.novcae.co.uk
 eeagle-extension.vercel.app
 eeaglevpn.com
 eeddit.com
@@ -11499,6 +11494,7 @@ engineercollege.co.cc
 engineeringproxy.co.cc
 engineeringvpn.xyz
 engineersurf.co.cc
+england.sovra.ir
 englandproxy.com
 english-jp.easterndns.com
 english.iloveyouxav.com
@@ -11767,6 +11763,7 @@ exoplay.com
 exoproxy.com
 exorcismus.co.cc
 exoticnow.co.cc
+exp.telehelp.top
 exp99.com
 expatshield.com
 expectmark.com
@@ -11976,7 +11973,6 @@ family.adguard-dns.com
 family.adguarddns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
-family.dns.doubleangels.com
 family.dns.dremaxx.com
 family.dns.mullvad.net
 family.dns.ningkelle.id
@@ -12654,6 +12650,7 @@ filtermenot.com
 filterninja.com
 filternot.com
 filterpast.com
+filterproof.com
 filtersbegone.com
 filtershekan.ws
 filtersneak.com
@@ -12782,6 +12779,7 @@ firewallsolution.co.cc
 firewell.info
 firewireproxy.co.cc
 firforex.co.cc
+firoeeni.info
 firoxy.com
 first-identify.co.cc
 first-night.co.cc
@@ -13538,7 +13536,6 @@ freehaven.net
 freehiddenvpn.gq
 freehidemyipaddress.blogspot.in
 freehighlevel.co.cc
-freehtc-proxyws.tk
 freeinfoproxy.co.cc
 freeinternetproxy.com
 freeinvest.fibersurf.co.cc
@@ -13551,11 +13548,9 @@ freelearn.myclarevision.com
 freelinefast.co.cc
 freelotto.com
 freelux.world
-freemagic.info
 freemangoz.co.cc
 freemarketingnow.co.cc
 freemask.info
-freeme.zqlz.us
 freemegasite.info
 freemeprxyy.co.cc
 freemicvpn.com
@@ -13750,7 +13745,6 @@ freevideoproxy.com
 freevisit.info
 freevmess.com
 freevoice.info
-freevoipapp.com
 freevpn-planet.net
 freevpn.com
 freevpn.live
@@ -13920,7 +13914,6 @@ frsurf.com
 fruforex.co.cc
 frugo.info
 fruit-proxy.co.cc
-fruit.golgoli2.co.uk
 fruitelegant.com
 fruto.info
 fryhole.com
@@ -14533,6 +14526,7 @@ gipvpn.com
 gipx.net
 girlhide.com
 girlygrill.tk
+gishniz.shambelile.co.uk
 gitdns.ddnsfree.com
 gitea.sukon.idv.tw
 githubcentral.com
@@ -14843,6 +14837,7 @@ google-mania-point.co.cc
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 google-search-s.easterndns.com
+google.com.mikata.ru
 google.unicoridor.ru
 googlecloud365.blog
 googlecloudserviceapi.com
@@ -15004,7 +14999,6 @@ great-hidden.co.cc
 great-improvement.co.cc
 great-start.co.cc
 great-way.co.cc
-great.cipservice.co.uk
 greataway.co.cc
 greatbreaker.co.cc
 greatbritania.co.cc
@@ -15265,7 +15259,6 @@ hacksmart.com
 hackthegadget.co.cc
 hacktivismo.com
 had-wait.co.cc
-hadaf.golgoli2.co.uk
 hades001.spv.gg
 haeundae.co.cc
 haf01.dnscry.pt
@@ -15320,6 +15313,7 @@ hangdongforex.co.cc
 hanniel.tech
 hanzibridge.com
 haphazardlyx.com
+hapoo.nanaz.co.uk
 happ-on.ru
 happ-proxy.biz
 happ-vpn.me
@@ -15979,6 +15973,7 @@ hifpsgame.com
 hifqtz.com
 hifu365.com
 hifu8.com
+high-performance.mahdibeir.ir
 high-rom-based.co.cc
 high15.com
 high2sky.com
@@ -16283,6 +16278,7 @@ homeworkhelp.click
 homeworkhelper.uk
 homita.id.vn
 homtextile.click79.com
+homus.ir.aaacchdaa.info
 honeckle.info
 honeygain.com
 honeygain.me
@@ -16296,6 +16292,7 @@ honkhonk.info
 hooliganska.duckdns.org
 hoopsmeats.co.cc
 hopad.co.cc
+hope.fastprx.co.uk
 hopeincollege.co.cc
 hopeproxy.com
 hopex.site
@@ -16654,6 +16651,7 @@ i-w.net
 i.233py.com
 i.233py.com.a.bdydns.com
 i.catclimb.com
+i.cpfrx.info
 i.cyberbomber.co.cc
 i.hate.fink.baumgardner.us
 i.iplaces.org
@@ -16871,6 +16869,7 @@ ilovepetezahparty.vincenzodimaro.it.cdn.cloudflare.net
 iloveprivacy.eu
 iloveprivacy.info
 iloveproxy.com
+iloveto.talk4fun.net
 iloveyourbeauty.com
 ilpphgf.ipv64.net
 ilron.com
@@ -16996,6 +16995,7 @@ influi.com
 info-hub.de
 info.desmos.live.cdn.cloudflare.net
 info.hsdjefferson.org
+info.north-kazakhstan.su
 infobuds.com
 infobuds.net
 infobyip.com
@@ -17339,6 +17339,7 @@ iq-anonym.chytrak.cz
 iq-challenge.co.cc
 iqbbhmzh.com
 iqia.org
+ir-clouds-do-clouds-llm-aml-deep-learning-gpt-asiatech-tct-ir.theatoms.co.uk
 ir-countdown.lewisj.co.uk
 ir-immortals.sponsorafuture.co.uk
 ir-ir-ir.grumpyoldmen.info
@@ -17460,6 +17461,10 @@ itpays2.com
 itproxy.co.cc
 itproxy.top
 itranslator.info
+itrsa.chiqui.ar
+itrsa.env.lntxbox.com
+itrsa.for-school.ololow.com
+itrsa.home.next.youradbyus.com
 its-giving.qwyns-up.in-here.yo.baumgardner.us
 its.fastprx.co.uk
 itsaplan.info
@@ -17557,6 +17562,7 @@ jackyes.ovh
 jacoto.com
 jade.rxi.cat
 jaded.tcpjack.com
+jadid.zhigool.co.uk
 jadide.mamadali.co.uk
 jadwal3.co.cc
 jafe.info
@@ -17622,6 +17628,8 @@ jcbm-mc.uk.cdn.cloudflare.net
 jcink.com
 jcz.net
 jdb.iot64.de
+jdbggg6.ir.meli-n13.info
+jdbghg6.ir.meli-n13.info
 jeal.info
 jealousvpn.xyz
 jebbies.com
@@ -17675,6 +17683,7 @@ jgofiles.com
 jh2.info
 jh8.info
 jhb01.dnscry.pt
+jhndoes.co.uk
 jhonty.com
 jhsdeuqk.com
 jhyrbbzo.com
@@ -17813,7 +17822,9 @@ joinfufeitizi.com
 joinguoneijichang.com
 joinhaita.com
 joinmassive.com
+jointeam-c00lkid.today.k.vu
 joinyongjiumianfeijichang.com
+joje.goooalir.co.uk
 jojoware.com
 joker.podzone.net
 jokerjester.co.cc
@@ -17881,7 +17892,6 @@ jpgload.com
 jpmj.dev
 jpok.996333.xyz
 jprox.com
-jpser.ra3.us
 jptrvzzc.com
 jpunblocktkvesttkntus.tk
 jpunblocktkvesttkntus9.tk
@@ -19243,7 +19253,6 @@ liftblock.com
 liftproxy.xyz
 light-jumping.co.cc
 light-monochrome.co.cc
-light.paperteapot.com
 light.registration.abrdns.com
 lightandflight.co.cc
 lightbluedark.co.cc
@@ -19267,6 +19276,7 @@ lightspeed.lat
 lightspeed.qr-code.co.za
 lightspeedisass.shop
 lightspeedisgay.cfd
+lightspeedsystems.help
 lightsrf.co.cc
 lightstared.co.cc
 lightsurf.co.cc
@@ -19320,6 +19330,7 @@ lindsay.run
 lindung.pp.ua
 line-behind.co.cc
 linear.ws
+linen.ashwren.xyz
 linetechnet.co.cc
 linewize.broomleigh.org
 linewizenet.easterndns.com
@@ -19537,7 +19548,6 @@ lockproxy.co.cc
 lockproxy.com
 locosurf.co.cc
 lodovica.com
-loga86.sorrelbay.xyz
 logbuster.com
 logbuster.net
 logcraft.shop
@@ -19672,7 +19682,6 @@ lrga.space
 lroxy.com
 ls.app
 lslnyjq.uk
-lstydcrm.com
 lt-vil-w-2.nashkan.net
 lt-vil-w-3.nashkan.net
 lt7.info
@@ -20012,7 +20021,6 @@ marslink.vip
 marsproxies.com
 marsproxy.com
 martyrs.co.cc
-masachoset.rah-toro-mikhanad.info
 maseratisurf.co.cc
 masforex.co.cc
 masgl.store
@@ -20114,6 +20122,7 @@ mathwonders.xyz
 matorian.pro
 matrixvpn.net
 matrixxx.vip
+matrixxx.wtf
 matthias-prost.com
 matura.co.cc
 matzoo.com
@@ -20201,6 +20210,7 @@ mechanicalvpn.xyz
 mechanikdns.kozow.com
 mecloud.info
 medang.co.cc
+media-content-server.farx-renami.ir
 media-proxy.com
 media.logic.postie.org
 media.music.orienta.com.br
@@ -20307,7 +20317,6 @@ merd.info
 merepihalam.co.cc
 merletn.org
 merrynewyear.com
-meshki.goooalir.co.uk
 mesl.cloud
 mesotheliomadoctorone.co.cc
 mesotheliomaforexforex.co.cc
@@ -20423,7 +20432,6 @@ milanavpn.com
 milanopuma.ir
 mildstocks.co.cc
 mildway.co.cc
-mile20.sorrelbay.xyz
 mileforex.co.cc
 milene.com
 milf-hunter.ikat.org
@@ -20659,6 +20667,7 @@ mofang86.com
 mofangvpn.com
 moforex.co.cc
 mofreetime.com
+mogokoko.mazhol.info
 mogotech.net
 mogujiasu.net
 moguvpn.net
@@ -20844,7 +20853,6 @@ mqkqwy1z.baylib.top.cdn.cloudflare.net
 mqlook.com
 mqrxgzi4.com
 mr-romero.com
-mr.ps.u6.goh.ic.m.99-99-63-75.ir
 mr7.org
 mrcloak.com
 mrdot.t28.net
@@ -20899,8 +20907,8 @@ mtagprox.com
 mten12.free.fr
 mtpr.telehelp.top
 mtpro.xyz
+mtproto.tgfast.top
 mtproxy.mom
-mtproxygram.lol
 mttbkk.com
 mtunnel.com
 mtviewbaptist.org
@@ -20923,6 +20931,7 @@ mullvad.net
 multeng.ydns.eu
 multi.dns.marbledfennec.net
 multipleway.co.cc
+multiplydose.com
 multiproxy.cn
 multipurpose1.terumi.club
 multisensorvpn.xyz
@@ -21276,7 +21285,6 @@ nab.goooalir.co.uk
 nabire.co.cc
 nadik.host
 nafftunnel.co.cc
-naganohara-yoimiya.momokko.moe
 nahidontneed.help
 naichacloud.net
 naichayun.net
@@ -21542,7 +21550,6 @@ neverstoped.co.cc
 new-channel.co.cc
 new-condo.co.cc
 new-fast.co.cc
-new-for-you.ir.hohoshshs.info
 new-free-unblock.co.cc
 new-freedomsurf.co.cc
 new-identity.co.cc
@@ -21890,6 +21897,7 @@ nofilter.us
 nofilters.eu
 nofilters.net
 nofirewall.co.cc
+nogfdb.ipv64.net
 noh.anotelinopalk.co.uk
 noh.ionox.co.uk
 nohardacces.co.cc
@@ -22059,6 +22067,7 @@ notwork.in
 notyour.info
 notyourip.com
 nougatnano.co.cc
+nova.ashwren.xyz
 nova.vg
 nova16.com
 novahistory.ibernoticias.com
@@ -22295,7 +22304,6 @@ obhodvpn.help
 obion.info
 obje.info
 object-shoots.co.cc
-objectpeak.org
 oblimanias.co.cc
 obokicygo.tattoo
 obscura.net
@@ -22789,6 +22797,7 @@ orbit.bio.xand.es
 orbit.craft.kuede.info
 orbitbasalt.com
 orbitqgr7v.info
+orbittulip.heronglade.space
 orbitzinc.com
 orchid.paperteapot.com
 ord01.dnscry.pt
@@ -22922,6 +22931,7 @@ owngold.co.cc
 ownsurf.co.cc
 ownthe.net
 owo.rawr.africa.com
+owrqqrpeit5w.online
 oxforex.co.cc
 oxogen.co.uk
 oxyhi.com
@@ -22950,6 +22960,7 @@ p.mot.cc
 p.roxies.info
 p.runnix.com
 p.sexypenguins.com
+p.theartieschaffer.com
 p.vefire.com
 p.xxxy.info
 p0.freedns.controld.com
@@ -23015,13 +23026,13 @@ paktoproxy.co.cc
 paku.f5.si
 pakupaku.bounceme.net
 paladinvpn.com
+palange-joybar.im.afusbansdkfi.info
 paleoy.com
 pallmalls.co.cc
 palmgreen.co.cc
 palpaynow.co.cc
 paltronicsvpn.com
 pamdor.co.cc
-pan.yuhui.eu.org
 pancakes.group
 pandacafe.info
 pandaexpert.xyz
@@ -23166,6 +23177,7 @@ paxil.fun
 paxoon.com
 pay-dun.co.cc
 pay4app.store
+paydar.goooalir.co.uk
 paydns.wechatpay.cn
 paydns.weixin.qq.com
 paydomain.co.cc
@@ -23335,7 +23347,6 @@ pexo.org
 pezishka.com
 pf2oxqgk.com
 pfconf.co.cc
-pfypikij.com
 pg2r.com
 pgbaproxy.co.cc
 pgglrz85.com
@@ -23484,6 +23495,7 @@ pinoyengine.uni.me
 pinproxy.com
 pintarse.com
 pinweb.info
+pioli.mahdibeir.ir
 piotrsobczak.com
 pipebar.com
 pipemoth.com
@@ -23596,8 +23608,8 @@ plasmaforex.co.cc
 plastad.com
 plastiques.info
 plater.info
+platform.everfi.cf
 platinumunblocker.com
-plato-vpn.com
 platobox.info
 platobox.net
 platobox.org
@@ -23650,6 +23662,7 @@ playzoneco.com
 pleaforex.co.cc
 pleasantbesurf.co.cc
 pleasefreeme.com
+pleaseinput.html-5.me
 pleaseproxyme.com
 pleaseuseme.co.cc
 pleaseworkiwantutopia.faizinternational.com.np
@@ -23682,7 +23695,6 @@ pluton.plan9-dns.com
 plutoproxy.com
 plyed.com
 plyxaro.ru
-plzwork.lat
 pm7051-br.xyz
 pmnetgan.co.cc
 pmnt4bn50c-20c12.kxcdn.com
@@ -23695,6 +23707,7 @@ pocketnerve.com
 pocketsurf.co.cc
 podcamber.com
 podolsky.co.cc
+pofak.mikhay.co.uk
 poft.top
 pogw.info
 point.scheduleholiday.christmas
@@ -23707,8 +23720,6 @@ pokimon.net
 pokinev.ru
 polandfreeproxy.blogspot.fr
 polandgrows.com
-polar.paperteapot.com
-polar.velvetwindow.cc
 polaris.mrmartian.co
 polarproxy.com
 pole.ws
@@ -23772,6 +23783,7 @@ poro6.com
 portable-proxy.co.cc
 portainer.calilnegociosimobiliarios.shop
 portal.app.dontdrinkthekoolaid.duckdns.org
+portal.dont-let-securly-block-this.duckdns.org
 portal.webgis.ro
 portaling.com
 portbj.xyz
@@ -23911,6 +23923,7 @@ premium-proxy.info
 premium-vpn.app
 premium-vpn.store
 premium-web.info
+premium.speed-benz.co.uk
 premium4all.net
 premiumbrowser.co.cc
 premiumit.info
@@ -23968,7 +23981,6 @@ pripforex.co.cc
 priproxy.freeoda.com
 prism.global.ssl.fastly.net
 prismaticsilo.com
-prismcave.com
 prismtundra.com
 prissforex.co.cc
 privacy-online.info
@@ -24077,6 +24089,7 @@ pro-matic.appspot.com
 pro-tower.com
 pro-xy.ronaldmojica.com
 pro.blaster.ch
+pro.khoorshid.co.uk
 pro.shecan.ir
 pro.theelse.com
 pro0oxy.blogspot.com
@@ -24178,6 +24191,7 @@ protectproxy.org
 protectsurf.co.cc
 proteico.com
 proton-vpn.help
+protondownload.com
 protonvpn.ch
 protonvpn.com
 protonvpn.net
@@ -24639,6 +24653,7 @@ proxy.festivalbdbeja.net
 proxy.fit
 proxy.flatguide.de
 proxy.fm
+proxy.foriran.co.uk
 proxy.forkbomb.xyz
 proxy.fraggersinc.com
 proxy.furniturize.com
@@ -25777,6 +25792,7 @@ proxystake.com
 proxystar.my3gb.com
 proxystar.net
 proxystar.org.ru
+proxystar.tgfast.top
 proxystars.com
 proxystart.com
 proxystash.org
@@ -26092,6 +26108,7 @@ pulleyforex.co.cc
 pulob.com
 pulodyii.com
 pulsarloom.com
+pulse.driftquill.click
 pulyavpn.app
 pulyavpn.blog
 pulyavpn.cc
@@ -26183,7 +26200,6 @@ pvsv.io
 pw7t90o9kvccsjp2pjxgzessp.online
 pwned.b123.cc
 pwoxi.com
-pws.prserv.net
 pwwtpiby.com
 px.gs
 px000.com
@@ -26336,6 +26352,7 @@ quentaviro.xyz
 quequero.org
 querida.info
 query.hdns.io
+query.mahdibeir.ir
 query.mobyds.com
 queryology.com
 quesosdeasturias.info
@@ -26381,7 +26398,7 @@ quickwebs.info
 quickyloans.co.cc
 quiethaven.top
 quikproxy.com
-quill.paperteapot.com
+quill.heronglade.space
 quilltutors.com
 quinhamilio.gmsgroup.app
 quintal.info
@@ -26396,6 +26413,7 @@ quix-vpn-res-bucket.s3.amazonaws.com
 quix-vpn.com
 quix-vpn.firebaseapp.com
 quixoo.com
+quiz-70.pro
 quiz.field.wildspark.net
 quiz.teach.secold.com
 quiz25.live
@@ -26415,7 +26433,6 @@ qv2ray.org
 qwerty.web-pros.co.uk
 qwertyuiop.gmsgroup.app
 qwiepc.com
-qwn4.bogod.ir
 qwpien.com
 qwq-kuailian.com.cn
 qwruo.com
@@ -26481,7 +26498,6 @@ rahavard365.co
 raidnas.xyz
 raidsurf.co.cc
 railoneproxy.co.cc
-rain.paperteapot.com
 rainbowproxy.co.cc
 rainbowproxy.com
 rainbowsurf.com
@@ -26528,6 +26544,7 @@ randomcloak.com
 randomdomain.shop
 randomip.co.cc
 randomproxy.co.uk
+randomproxy.com
 randomspike.com
 randomsurf.co.cc
 range-option.co.cc
@@ -26690,6 +26707,8 @@ redcode.co.cc
 redded.info
 redfinger.com
 redfirestorm.co.cc
+redflag.cc.tspu.top
+redflag.yazaebalsyadelatproxy.com
 redgirl.co.cc
 redhatproxie.co.cc
 redhidinghood.com
@@ -26741,7 +26760,6 @@ refernet.co.cc
 referralprofit.co.cc
 referringsites.co.cc
 refilli.com
-refiq.poolaki.co.uk
 refl.info
 reflect4.me
 refreforex.co.cc
@@ -26987,6 +27005,7 @@ rikanvex.study
 rilaic-multi.daonidc.com
 rilmeforex.co.cc
 rimalmotors.com
+rimira82.ashwren.xyz
 rin.sh
 ring.clean.abrdns.com
 ringfire.co.cc
@@ -27211,9 +27230,8 @@ ru-mos-w-1.nashkan.net
 ru-mos-w-2.nashkan.net
 ru-mow.doh.sb
 ru-planetvpn.com
+ru1.telehelp.top
 rubbesan.co.cc
-ruby.paperteapot.com
-ruby.velvetwindow.cc
 rubyarcade.pages.dev
 rubyfish.cn
 rubyproxy.com
@@ -27351,6 +27369,7 @@ sacarino.es
 sacr.info
 sacrarium.luminiferous.abrdns.com
 sacredshare.co.cc
+sadaservers.online
 sadboxs.com
 sadihforex.co.cc
 sadnis.com
@@ -27514,6 +27533,7 @@ sarawut.ddns.net
 sarinproxy.co.cc
 sarnen.net
 sarunforex.co.cc
+sarzamin.4allbest.shop
 sascha-rabold.de
 saselinux.com
 sasemas.org
@@ -27768,6 +27788,7 @@ sebytech.com
 sec-tunnel.com
 sec.iamninja.ru
 sec4you.net
+secend-co.8keymond.site
 secforads3.ch
 second-center.co.cc
 secondary.dns.yandex.ru
@@ -27897,7 +27918,25 @@ security.rabbitdns.org
 securitygladiators.com
 securitykiss.com
 securitytool.co.cc
+securly.com.0x35a4e4f5.cc
 securly.com.atamanco.eu
+securly.com.australianwildharvest.com
+securly.com.bangerade.us
+securly.com.bookpropofplace.com
+securly.com.dnscream.com
+securly.com.dnsear.com
+securly.com.dynamosolutions.com.ar
+securly.com.installgentoo.com
+securly.com.jackietian.com
+securly.com.konpan.ch
+securly.com.laangles.com
+securly.com.riteeats.com
+securly.com.salavat.ru
+securly.com.setto.cl
+securly.com.sorynov.cl
+securly.com.syno-wfr.ch
+securly.com.tongbaoyule999.com
+securly.com.vslui.net
 securly.mom
 securlypro.site
 secvpnproxy.co.cc
@@ -28024,7 +28063,6 @@ server4surf.co.cc
 server5.eu
 server62.info
 server63.esantion.info
-server63.server-space52.info
 server83.esantion.info
 server93.server-space52.info
 serveressentials.co.cc
@@ -28224,6 +28262,7 @@ shapoopi.info
 shaptech.net
 shareaha1.com
 shared.asdfg.us
+shared2.ddproxy.xyz
 sharedmyprox.co.cc
 sharedproxy.com
 sharedproxy.net
@@ -28321,6 +28360,7 @@ shopboog.com
 shopcars.co.cc
 shopcube.pro
 shopdiamonds.co.cc
+shopify.appnormoor.info
 shopify.appnormoor.online
 shopipad.co.cc
 shopluxury.net
@@ -28401,7 +28441,6 @@ silkquorum.com
 silkyportal.com
 sillygaming.org
 sillysurf.com
-silnet.varfootball.co.uk
 siltwarp.com
 silver.ciaude.co.uk
 silvercare.co.cc
@@ -28972,6 +29011,7 @@ sothat.net
 sotk.am
 sotokoya.co.cc
 sotoproxy.co.cc
+souer.kozow.com
 souljahproxy.co.cc
 soulone.ddns.net
 soulring.info
@@ -29050,8 +29090,11 @@ speed-limit.info
 speed-links.info
 speed-most.co.cc
 speed-proxysde.tk
+speed-speed.co.uk
 speed.24.gp
 speed.fibersurf.co.cc
+speed.foriran.co.uk
+speed.runserver.co.uk
 speed24h.com
 speed4up.com
 speedair.info
@@ -29256,7 +29299,6 @@ sritforex.co.cc
 srlvptke.com
 srm.name
 sromforex.co.cc
-srv-qdpvxq.mtp-ab.lol
 srv-revprox-01.atakorah.com
 srv01.dns64.de
 srv02.dns64.de
@@ -29275,6 +29317,7 @@ ssap.info
 ssarea.com
 ssbdgef.com
 sscard.co.cc
+ssd.medisyctl.info
 ssdairport.com
 sseo.info
 ssgreen.org
@@ -29546,13 +29589,13 @@ storie.info
 storkswift.com
 stormblck.co.cc
 storming-band.co.cc
+stormnighter.com
 stormproxies.com
 stormyknight.co.cc
 str7.biz
 str8up.com
 straightrazor.co.cc
 strait-of-hormuz.ir.bcsadwtgd.info
-strait-of-hormuz.ir.jursdheks.info
 strange-things.co.cc
 strassmair.org
 strata.gurupannu.com
@@ -29688,6 +29731,7 @@ suddenproxie.co.cc
 sudo.rm-rf.cloud
 sudoaptupdate-y-sudoaptupgrade-y.logmanfi.info
 sudosu.appnormoor.info
+sudosu.appnormoor.online
 sudoukayo.dtdns.org
 suff.info
 suinfra.com
@@ -29732,6 +29776,7 @@ sunsett.cc.cdn.cloudflare.net
 sunsett.icu.cdn.cloudflare.net
 sunslicer.com
 sunvpn.net
+suodbo.co.uk
 supect.com
 super-fast.co.cc
 super-massive.co.cc
@@ -30088,6 +30133,7 @@ surfescalade.co.cc
 surfescape.co.cc
 surfespn.co.cc
 surfetrade.co.cc
+surfeverywhere.com
 surfexam.co.cc
 surfexec.co.cc
 surfexplore.tk
@@ -30677,11 +30723,11 @@ szfi.com
 szpo.com
 szvy.xyz
 szyrzyk.pl
+t-dz.com
 t-kuailian.com.cn
 t-vir.us
 t.jimmy.best
 t.lifestylethailand.com
-t.yuhui.eu.org
 t1-proxy.co.cc
 t1.lava-pro.ru
 t3r.info
@@ -30775,6 +30821,7 @@ task.major.assholetenants.com
 tasknivol.com
 tasks.gov.heronquays.com
 tasks.media.bianchetti.com.ar
+tassian.goooalir.co.uk
 tastyweary.com
 taufner.net
 tavanza.com
@@ -30853,11 +30900,13 @@ teentime.yafro.com
 teersforex.co.cc
 teh-best.co.uk
 tehbox.com
+tehran.bingi.co.uk
 tejiass.com
 tekape.co.cc
 teknorota.com
 telc.us
 teledata.info
+teledomen.lol
 telefonillos.com
 telegramnn.org
 telegramproxy.internetofthingsdev.com
@@ -30887,6 +30936,7 @@ tenmei.casacam.net
 tenpass.com
 tenprox.co.cc
 tenta.io
+teo.telehelp.top
 teramycin.co.cc
 teranostra.co.cc
 teranova.co.cc
@@ -30898,6 +30948,7 @@ tercumehizmeti.com
 terd.info
 terimsforex.co.cc
 termitepower.info
+termsnal.co.uk
 terorproxy.co.cc
 tersforex.co.cc
 teslacoils.org.uk
@@ -31677,7 +31728,6 @@ trez.info
 trf01.dnscry.pt
 trgc.opt.fimserve.com
 tri-dns.net
-trial3.proxytale.lol
 trialproxy.com
 trialpxy.allalla.com
 triangular.info
@@ -31786,6 +31836,7 @@ ttsurfer.co.cc
 ttsw557.app
 ttunnel.com
 ttunserver.com
+tty.cism-ms.ru
 ttza.com
 tu1jm4fk.com
 tuanben.freetzi.com
@@ -32120,11 +32171,13 @@ uhhidk.cxhzegpg.shop
 uhk.in
 uhomelab.duckdns.org
 uhuf.com
+uhutg.nas64.de
 uhzuran.win
 uiovsjdfkldsf.jksdlfkesdf.nshosting.xyz
 uisujhks.com
 ujnp.com
 ujsrxts.com
+uk-02.rrhosting.eu
 uk-lon.doh.sb
 uk-proxy.co.uk
 uk-proxy.org.uk
@@ -32179,6 +32232,7 @@ ultrajuegos.info
 ultramatheducation.raspberryip.com
 ultraproxy.biz
 ultraproxy.info
+ultraproxy.shop
 ultrareach.com
 ultrareach.net
 ultrasurf.es
@@ -32760,7 +32814,6 @@ uniub.srvdns.de
 universal.nz.gs
 university.fibersurf.co.cc
 universitylibrary.co.cc
-universitylookup.org
 universityonline.co.cc
 universityproxy.com
 universityproxy.net
@@ -33137,7 +33190,6 @@ v.itsa.cc
 v.qdev.cc
 v.recipes
 v.theartieschaffer.com
-v.yuhui.eu.org
 v.yuwentian.com
 v04.info
 v0dka.ru
@@ -33501,9 +33553,9 @@ villi.shurakenas.ru
 vilydom.nz.gs
 vimgi.com
 vinagre.info
+ving.mozitop.co.uk
 vingo.us.to
 vinny-stinks-like-dudu.com
-vinyga35.quillmarsh.xyz
 violet.ashwren.xyz
 vioxxlawsuitforex.co.cc
 vioxxxlawsuit.co.cc
@@ -33748,7 +33800,6 @@ vpn.now
 vpn.odeccit.com
 vpn.org
 vpn.pro
-vpn.protondownload.com
 vpn.rynet.link
 vpn.satadru.dev
 vpn.setlion.net
@@ -34421,6 +34472,7 @@ webmailwireless.co.cc
 webmeel.pragmasec.nl
 webminster.co.uk
 webnew.info
+webo-cloud.reglator-co.space
 webonehosting.co.cc
 webonlineproxy.info
 webopen.info
@@ -34557,6 +34609,7 @@ webzv.com
 wec-httpdns-platform-dbankcloud-com-drcn.region.dbankedge.cn
 wedding-present.us
 weddinglove.co.cc
+wedgdh.wefds.sharptutor.net
 wednesday-proxy.co.cc
 wednesdayrain.co.cc
 weedproxy.com
@@ -34819,7 +34872,6 @@ wivpn.help
 wizardgain.com
 wizjub.com
 wizkif.com
-wj-letsvpn.com
 wjpiwixm.com
 wkccp.com
 wkd4zoi1.online
@@ -35284,7 +35336,6 @@ www.2unblockwebsites.info
 www.2webh.com
 www.2week.info
 www.3-5.us
-www.3.theartieschaffer.com
 www.3035.info
 www.30i.info
 www.310.in
@@ -35429,7 +35480,6 @@ www.90q.info
 www.911proxy.com
 www.911surf.info
 www.918y.com
-www.94.theartieschaffer.com
 www.95av.com
 www.95f.net
 www.960.us
@@ -35523,7 +35573,6 @@ www.accessum.net
 www.accessum.org
 www.accesswire.info
 www.acehtimur.com
-www.aceproxyips.tk
 www.acessototal.net
 www.acgroup.in
 www.acmeblock.com
@@ -35542,7 +35591,6 @@ www.activewebproxy.cf
 www.actproxy.com
 www.acur.info
 www.ad-it.info
-www.adaptiveproxy.com
 www.adaw.info
 www.adbuy.info
 www.addnetworks.com
@@ -35551,8 +35599,6 @@ www.addwheel.com
 www.adeniji.net
 www.adfreeproxy.com
 www.adherence.info
-www.adiestrado.com
-www.adihash.net
 www.adita.info
 www.admindeals.com
 www.adminrush.com
@@ -36163,7 +36209,6 @@ www.bfem.info
 www.bfis.info
 www.bfsg.info
 www.bfxe.com
-www.bhghhfhgffghfjh.152-53-136-204.plesk.page
 www.bhproxy.com
 www.bhuntsports.com
 www.bhx2.com
@@ -36261,6 +36306,7 @@ www.blockfilter.info
 www.blockhelp.com
 www.blockid.info
 www.blockify.com
+www.blockit.org
 www.blockk.info
 www.blocklink.info
 www.blockmenot.com
@@ -38023,6 +38069,7 @@ www.freeproxyking.com
 www.freeproxyline.com
 www.freeproxylinks.com
 www.freeproxylist.org
+www.freeproxylists.com
 www.freeproxylists.net
 www.freeproxyserver.ca
 www.freeproxyserver.com
@@ -38924,7 +38971,6 @@ www.i-reland.com
 www.i-space.tv
 www.i-tunnel.net
 www.i-w.net
-www.i.cpfrx.info
 www.i13.us
 www.i15.info
 www.i6v.net
@@ -39015,7 +39061,6 @@ www.illescas.info
 www.iloveny.be
 www.iloveprivacy.info
 www.iloveproxy.com
-www.iloveto.talk4fun.net
 www.iloveyourbeauty.com
 www.ilron.com
 www.iluvjz.info
@@ -39924,7 +39969,6 @@ www.meown.net
 www.mepro.info
 www.merd.info
 www.merletn.org
-www.merrynewyear.com
 www.mesotheliomaproxy.com
 www.metalvideo.cz
 www.metaspinner-media.de
@@ -40398,7 +40442,6 @@ www.nofilter.info
 www.nofilter.us
 www.nofilters.eu
 www.nofilters.net
-www.nogfdb.ipv64.net
 www.nohis.com
 www.noiban.com
 www.noip.in
@@ -40706,7 +40749,6 @@ www.ozaboo.com
 www.ozgurdizayn.com
 www.p-pass.info
 www.p-tunnel.com
-www.p.theartieschaffer.com
 www.p12p.com
 www.p4fb.com
 www.p908.com
@@ -40888,7 +40930,6 @@ www.playsite.info
 www.playtimeonschool.info
 www.playwell.info
 www.pleasefreeme.com
-www.pleaseinput.html-5.me
 www.pleaseproxyme.com
 www.pleasuremyip.info
 www.pleave.com
@@ -40926,7 +40967,6 @@ www.porndays.com
 www.porneveryday.com
 www.pornoproxy.com
 www.poro6.com
-www.portal.dont-let-securly-block-this.duckdns.org
 www.portaling.com
 www.portela.info
 www.posfo.com
@@ -41874,6 +41914,7 @@ www.proxyrent.com
 www.proxyresource.org
 www.proxyresources.com
 www.proxyreview.net
+www.proxyring.com
 www.proxyrio.com
 www.proxyriver.com
 www.proxyroad.com
@@ -42754,7 +42795,6 @@ www.securitize.info
 www.security-web.info
 www.securitygladiators.com
 www.securitykiss.com
-www.securly.com.jackietian.com
 www.sedot.in
 www.seedor.net
 www.seedrs.info
@@ -43170,7 +43210,6 @@ www.sorare.info
 www.sordy.com
 www.sorrylate.cf
 www.sosneaky.com
-www.souer.kozow.com
 www.soulring.info
 www.sourbook.com
 www.sourcebox.info
@@ -44132,7 +44171,6 @@ www.ugproxy.com
 www.uhairstyle.com
 www.uhk.in
 www.uhuf.com
-www.uhutg.nas64.de
 www.ujnp.com
 www.uk-aukthrees.tk
 www.uk-ip.gq
@@ -44275,7 +44313,6 @@ www.unblockany.com
 www.unblockanysite.net
 www.unblockanysitefast.ml
 www.unblockanything.com
-www.unblockanything.info
 www.unblockaproxy.com
 www.unblockasite.com
 www.unblockbebo.info
@@ -44319,7 +44356,6 @@ www.unblocker.us
 www.unblocker.ws
 www.unblockerproxy.ws
 www.unblockerz.com
-www.unblockescape.com
 www.unblockeverysite.com
 www.unblockevwerywherexip.tk
 www.unblockexpress.com
@@ -45405,7 +45441,6 @@ www.youtubeunblocked.com
 www.youtubeunblocker.org
 www.youtubeunlocked.com
 www.youtubewebproxy.com
-www.yowus.html-5.me
 www.yowza.info
 www.yoyoproxy.com
 www.yoza.info
@@ -45413,9 +45448,7 @@ www.yrid.com
 www.ysss.info
 www.ytunnel.com
 www.yufe.info
-www.yuhui.eu.org
 www.yuze.info
-www.yuzutyan-3.ipv64.net
 www.yvhm.com
 www.yxorproxy.com
 www.yzla.com
@@ -45559,7 +45592,6 @@ x-fast.co.cc
 x-fg-gg-g-f.mywire.org
 x-it.us
 x-kicker.co.cc
-x-lets-vpn.com
 x-o-x.duckdns.org
 x-pass.info
 x-proxy.com
@@ -45627,6 +45659,7 @@ xemul.co.cc
 xenergy.cc
 xenodiagnosis.karrozzin.cloud-ip.cc
 xenology.co.cc
+xenon.foriran.co.uk
 xeovo.com
 xepox.co.cc
 xerbit.xyz
@@ -45762,7 +45795,6 @@ xn--9kqv25eu2o.org
 xn--9kqy4s3udk6o7c514nf9a.com
 xn--cdwm5qvpn.com
 xn--cesw6hd3s99f.com
-xn--chqymv5tdjrxz7b.com
 xn--com-p18d07pm2ig92a.com
 xn--com-p18d52m15kg92a.com
 xn--durhre-yxa.de
@@ -45943,7 +45975,6 @@ xyz2.zmjflow.com
 xyz3.jammerxd.dev
 xyz3.zmjflow.com
 xzpjmrpb.com
-xzq9.bogod.ir
 xzz.in
 y-proxy.com
 y.ninth.biz
@@ -46001,6 +46032,7 @@ yarak.luminiferous.abrdns.com
 yario.ru
 yarp.lefolgoc.net
 yarvalionline.blogfa.com
+yarvio.ru
 yasak.cn
 yasakdel.com
 yasaksiz.org
@@ -46240,12 +46272,12 @@ youyun688.com
 youyun688.net
 yovbak.com
 yowhatsthe.date
+yowus.html-5.me
 yowza.info
 yoygstbx.com
 yoyoip.info
 yoyoproxy.com
 yoyovpn.org
-yoyoyo.ip.uo.germidoko.com.pl
 yoza.info
 yozoragames.mills-family.us
 ypork.com
@@ -46269,6 +46301,7 @@ ytyt.kozow.com
 yuanmingming.com
 yufe.info
 yuhsce.easterndns.com
+yuhui.eu.org
 yui.cat
 yujiasu.click
 yuki-bbs64c.wan64.de
@@ -46293,6 +46326,7 @@ yuze.info
 yuzu-4.vpn64.de
 yuzu-haifu.ipv64.net
 yuzu.easterndns.com
+yuzutyan-3.ipv64.net
 yvanliang.tech
 yvhm.com
 yvr01.dnscry.pt
@@ -46469,6 +46503,7 @@ zenvorixa.xyz
 zenvpn.net
 zenxnet.com
 zephir.monocul.us
+zephyrotter.sorrelbay.xyz
 zepyerroman.free.fr
 zerivox.xyz
 zerlix.xyz
@@ -46574,6 +46609,7 @@ zlpa.loan
 zmienip.pl
 zncx.com
 znselxsz.com
+zo0g.site
 zo2.info
 zobo.info
 zogola.net
@@ -46689,6 +46725,7 @@ zymverto.ru
 zynqorelia.xyz
 zysz.com
 zz.darkenproject.com
+zzextyow.com
 zzoop.com
 zzyzz.info
 zzzz.taidzi.com
