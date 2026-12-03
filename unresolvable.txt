@@ -1,5 +1,0 @@
-europe-west.avastdns.com#3
-m.aproxy.nut.cc#2
-managed.phoenixitjobs.com#2
-proxy.qiqishou.cn#2
-surfmate.info#2
