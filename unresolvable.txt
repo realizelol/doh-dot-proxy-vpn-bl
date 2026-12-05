@@ -1,4 +1,2 @@
-ae1.indevs.in#2
-pws.prserv.net#2
-secure.avastdns.com#2
-zem.indevs.in#2
+ae1.indevs.in#3
+zem.indevs.in#3
