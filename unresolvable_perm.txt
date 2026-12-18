@@ -19797,6 +19797,7 @@ dns.msameh.tk
 dns.mtnh.tk
 dns.murzyn.top
 dns.ndo.dev
+dns.neutopia.org
 dns.nixnet.xyz
 dns.noobel.cn
 dns.nt63.me
@@ -55993,6 +55994,7 @@ prox-pray2god.tk
 prox-q.info
 prox-r.info
 prox-s.info
+prox-service.com
 prox-sunblock777.tk
 prox-t.info
 prox-today.com
