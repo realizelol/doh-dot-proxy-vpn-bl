@@ -3119,15 +3119,11 @@ aoxlink.info
 aoxlink.net
 aoxlite.s3.ap-east-1.amazonaws.com
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -3297,7 +3293,6 @@ areas.fun
 arenaproxy.xyz
 arethusa.su
 areyouconnected.free.fr
-areyousure.bostoncareercounselor.com
 argentinabelanda.co.cc
 argon.molinero.dev
 argovpn.com
@@ -3861,7 +3856,6 @@ bandido.org
 bandwidth-sharing.com
 bandwidthusage.co.cc
 bangaloreeducation.co.cc
-bankalar.org
 banking.industry9.com
 bankmp3.info
 bankproxy.com
@@ -4837,7 +4831,6 @@ blockremover.com
 blockshoter.co.cc
 blockskip.com
 blocksoff4.info
-blockspy.nz.gs
 blockstop.info
 blockstop.net
 blocksufer.co.cc
@@ -8037,7 +8030,6 @@ demand-all.co.cc
 demon.azurewebsites.net
 demononthebooks.co.cc
 demonproxy.com
-demonzero.space
 demoversions.co.cc
 demy.name
 den01.dnscry.pt
@@ -10058,7 +10050,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -13492,8 +13483,6 @@ frigga.info
 frigginpacketyo.global.ssl.fastly.net
 frigginpaketyo.global.ssl.fastly.net
 frittata.info
-frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
 frivsurf.co.cc
 frizzlestock.co.cc
 frkn.frkn.cloud
@@ -13502,7 +13491,6 @@ frog.szvy.win
 froggies.kozow.com
 frogiee1stoolbox.eu.org
 frogieeisback-edu.zone.id
-frogierecatontop.shop
 frogies.global.ssl.fastly.net
 frogiesarcade.com
 frogiesarcade.dev
@@ -14002,7 +13990,6 @@ getkaring.org
 getlantern.org
 getlantern.org.s3-website-us-east-1.amazonaws.com
 getlazy.nz.gs
-getmalus.cn
 getmalus.com
 getmalus.net
 getmdl.io
@@ -16169,7 +16156,6 @@ hypersitesbreaker.co.cc
 hypersock.com
 hyperspace.toxopeus.it
 hypertunnel.info
-hypervideo.nz.gs
 hypnoritual.co.cc
 hypnoticgirl.com
 hypon.com
@@ -16337,7 +16323,6 @@ ihatefilters.com
 ihatefilters.info
 ihateforex.co.cc
 ihatemyboss.co.cc
-ihaveadream.bostoncareercounselor.com
 ihavegems.com
 ihcloud.cc
 ihctw.synology.me
@@ -16575,7 +16560,6 @@ innov8ivetech.com
 innovation-make.co.cc
 innovativelearninghub.com
 inoa.info
-inobrowse.nz.gs
 inoproxy.com
 inplace.info
 inprivacy.info
@@ -16621,7 +16605,6 @@ insurancesurfing.info
 insuredvpn.com
 insureforex.co.cc
 int52.com
-intactor.nz.gs
 intactvpn.xyz
 intego.com
 integration.dnsteam.globuscs.info
@@ -17572,7 +17555,6 @@ kaiwu.xyz
 kaixincloud.top
 kajadehkaya.co.cc
 kajibekus.co.cc
-kaka3yd.cactostel.site
 kakaduvpn.blog
 kakawka05.duckdns.org
 kakistocracy.co.cc
@@ -18653,7 +18635,6 @@ libertyproxy.com
 libertyvpn.app
 libertyvpn.net
 libertyvpn.org
-library.bostoncareercounselor.com
 librarysurfer.co.cc
 librarytools.info
 libredns.gr
@@ -19387,7 +19368,6 @@ mariogold.com
 marizs23.com
 marjifx.club
 mark.h5network.com
-markasurf.nz.gs
 market-consultants.co.cc
 marketa.info
 marketbabies.co.cc
@@ -20382,7 +20362,6 @@ mydns.cloud
 mydns.ddns.me
 mydodgestealth.xyz
 mydogdied.vercel.app
-mydragon.nz.gs
 mydvister.com
 myeasyaccess.xyz
 myentry.info
@@ -20528,7 +20507,6 @@ myspace-unblocker.co.cc
 myspace-web-proxy.info
 myspace.net.pl
 myspace.pro.vg
-myspace4you.9hz.com
 myspaceair.com
 myspacegateway.com
 myspaceok.com
@@ -20542,7 +20520,6 @@ myspaceproxy.propunk.com
 myspaceproxylive.info
 myspaceproxysites.com
 myspaceprxe.info
-myspacer.nz.gs
 myspacetopsites.com
 myspacetwitter.co.cc
 myspaceunblock.org
@@ -20747,7 +20724,6 @@ needsurfspeed.co.cc
 neej.org
 neibu.911s5.net
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 nemuinemui-nemui.easterndns.com
@@ -22991,7 +22967,6 @@ pork.beer
 pork.icu
 pork.immo
 porkabes.co.cc
-porkssr.com
 porn-rank.com
 porndays.com
 porneveryday.com
@@ -23237,10 +23212,8 @@ privadagv.com
 privado.dev
 privado.io
 privado.live
-privado.nz.gs
 privado.wtf
 privadovpn.com
-privadovpn.lol
 privama.com
 privana.ru
 privata.info
@@ -23310,7 +23283,6 @@ proariel.dns-dynamic.net
 problack.info
 problock.info
 probs.info
-probxy.nz.gs
 probyte.top
 procks.com
 procksee.com
@@ -25458,7 +25430,6 @@ qfipsntg.com
 qfnpzahf.com
 qgdw.com
 qgfo.com
-qhah.com
 qhqi.top
 qianmingwei.cn
 qianmo.tw
@@ -25773,7 +25744,6 @@ ratedproxy.com
 ratewforex.co.cc
 rather-bigfree.co.cc
 ratiforex.co.cc
-ratonik.nz.gs
 ratpower.co.cc
 ratr.info
 ratsurf.co.cc
@@ -27116,6 +27086,7 @@ servebeer.com
 servefaststatic.work
 server-list.synclusiveinno.com
 server-list1.synclusiveinno.com
+server.dualrack.com
 server.felixf.eu
 server.gay.cat
 server.labs.tk
@@ -28253,7 +28224,6 @@ sproxy.net
 sproxybrtkhdes.tk
 sprrd.blogspot.com
 spry.mobi
-spryprox.nz.gs
 spunkyskunk.com
 spurred.asdfg.us
 sputnik-1.co.cc
@@ -28554,7 +28524,6 @@ stiriksjdks.easterndns.com
 stitchhot.com
 stkv.space
 sto01.dnscry.pt
-sto02.dnscry.pt
 stockbump.co.cc
 stockissues.co.cc
 stockondemand.co.cc
@@ -28661,7 +28630,6 @@ studyhabits.info
 studyhelp.info
 studymate.info
 studypro.info
-studystuff.bostoncareercounselor.com
 studysurf.com
 studytime.info
 studytube.info
@@ -29098,7 +29066,6 @@ surfengine.co.cc
 surfenhancer.co.cc
 surfequity.co.cc
 surfequitytrade.co.cc
-surferack.nz.gs
 surfercamps.com
 surferfastunblok.co.cc
 surferfree.co.cc
@@ -29982,6 +29949,7 @@ the-outstanding.co.cc
 the-past-few.co.cc
 the-revolutionary.co.cc
 the-rockway.co.cc
+the-social-proxy.com
 the.simplecharity.com
 the3unkn0wn.co.cc
 theadblocksg.duckdns.org
@@ -30371,6 +30339,7 @@ tonproxy.free.fr
 tonvpn.com
 tooa.info
 toobold.com
+toocoolforschool.donhoo.com
 toolara.net
 toolbardata.co.cc
 toolcio.com
@@ -32025,7 +31994,6 @@ usproxy.info
 usproxy.usa.cc
 usproxyserver.info
 ussecondline.com
-ussurfer.nz.gs
 ustrip.co.cc
 ustunnel.com
 usun.info
@@ -32541,7 +32509,6 @@ voidid.com
 voidnetwork.space
 voidnetwork.space.cdn.cloudflare.net
 volatr.xyz
-volcano.nz.gs
 volcanoerupt.co.cc
 volcanoeserupt.co.cc
 volcanosurf.co.cc
@@ -32968,6 +32935,7 @@ vpnzaychik.ru
 vpnzebra.com
 vpnzo-application.com
 vpork.com
+vpr.lol
 vproxonline.co.cc
 vproxy.net
 vprskun.com
@@ -38244,6 +38212,7 @@ www.keepanonymous.com
 www.keepbrowsing.com
 www.keephidden.com
 www.keepip.info
+www.keepitsecret.com
 www.keepme.info
 www.keepmesafe.info
 www.keeppro.com
@@ -38278,6 +38247,7 @@ www.killmyproxy.info
 www.kilos.info
 www.kinganonymous.com
 www.kingofproxies.com
+www.kingsproxy.com
 www.kingsurfproxy.com
 www.kingtech.info
 www.kip4.com
@@ -42363,6 +42333,7 @@ www.surfland.info
 www.surflife.info
 www.surflight.tk
 www.surfmap.info
+www.surfmate.info
 www.surfmenow.com
 www.surfmo.com
 www.surfmoo.com
@@ -45050,7 +45021,6 @@ yoyoip.info
 yoyoproxy.com
 yoyovpn.org
 yoza.info
-yozoragames.mills-family.us
 ypork.com
 yrc.synology.me
 yrid.com
@@ -45333,7 +45303,6 @@ zigzag.complex.abrdns.com
 ziigy.com
 zillowie.sparks.ddns-ip.net
 zilzilproxy.com
-zimbotop.nz.gs
 zingforex.co.cc
 zintuigen.com
 ziopj8ff.com
