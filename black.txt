@@ -125,7 +125,6 @@
 1.dns.noridev.moe
 1.fastfreesurfer.co.cc
 1.hotelne.com
-1.petros-m.ir
 1.rdnls.ru
 1.rock-review.ru
 1.thetravelingtourguide.com
@@ -288,6 +287,7 @@
 123proxygod.info
 123prxy.co.cc
 123sumo.net
+123torr.com
 123url.org
 123webproxies.info
 123xhj.com
@@ -5011,6 +5011,7 @@ boratproxy.com
 borbgbfx.cc
 border5.com
 borderlessvpn.io
+bore.pub
 boredatschool.com
 boredatschool.info
 boredatschool.net
@@ -5887,7 +5888,6 @@ caxc.atamanco.eu
 caytitf.com
 cazed.com
 cazzo.com
-cb.gripe
 cbay.info
 cbge.net
 cblox.info
@@ -7122,6 +7122,7 @@ cx2.us
 cx420.co.cc
 cxjxtnjdziinxq.xyz
 cxuforex.co.cc
+cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 cyanhide.co.cc
 cybear.website
 cybearvpn.com
@@ -9116,6 +9117,7 @@ dns.nhtsky.com
 dns.nic.in
 dns.niccoli.cc
 dns.nick-slowinski.de
+dns.nicolas-dorriere.fr
 dns.nicolas.vip
 dns.nieto.app
 dns.nietostuff.com
@@ -9676,6 +9678,7 @@ dnsadguard.co.uk
 dnsadguard.destaafif.my.id
 dnsaguard1.duckdns.org
 dnsaws.rasp.tv
+dnsbaru.id
 dnsbk.wns.watch
 dnsblock.grisumedia.de
 dnsbot.fiedin.com
@@ -10041,6 +10044,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -11009,6 +11013,7 @@ effectively-surf.co.cc
 effekt.me
 effervescent.co.cc
 efficient-solution.co.cc
+effuz.cn
 efilter.pl
 efilters.pl
 efkx.com
@@ -12147,7 +12152,6 @@ feherb.xyz
 fei.youtop.top
 feiba.cyou
 feihouyun.com
-feijicloud.info
 feijijiasu.net
 feijiyunvpn.org
 feilunvpn.com
@@ -13108,7 +13112,6 @@ freeconnect.lol
 freedaysurf.co.cc
 freedevpn.com
 freediddy.buzz.cdn.cloudflare.net
-freedih.bostoncareercounselor.com
 freednet.org
 freedns.controld.com
 freedom-angel.co.cc
@@ -13669,7 +13672,6 @@ fzvip.cc
 g-4.info
 g-65j.pages.dev
 g-league.co.cc
-g.eometryislife.bostoncareercounselor.com
 g01-cn.club
 g01.info
 g018fp82.com
@@ -15222,7 +15224,6 @@ hide.media
 hide.mn
 hide.network
 hide.not.info
-hide.pl
 hide.run4.us
 hide.services
 hide.sincevidaokthen.co.uk
@@ -15893,7 +15894,6 @@ hotsurfing.co.cc
 hottei.com
 hottunnel.com
 hotunblock.3owl.com
-hotvpn.help
 hotwatergate.co.cc
 hotwinebaskets.com
 housebabies.co.cc
@@ -18174,7 +18174,6 @@ kuailian-wp.com
 kuailian-zo.com
 kuailian.cc
 kuailian.dev
-kuailian.im
 kuailian.info
 kuailian.io
 kuailian.ooo
@@ -18457,6 +18456,7 @@ learn.vcsa.superportret.ru
 learn2surf.nz.gs
 learnaboutbillclinton.barellagirl.com
 learnaboutbillclinton.scrapitsoftware.com
+learnatschool.study
 learnbiologyquiz.win
 learnbla.org
 learnbridge.institute
@@ -18534,7 +18534,6 @@ lesly.info
 less-focus.co.cc
 lessonfly.com
 lessthan.tk
-lesuo.top
 letin.info
 letitgo.info
 letlab.online
@@ -18912,6 +18911,7 @@ loanszerodown.com
 lobby-school.co.cc
 locabrowser.com
 local-agency.co.cc
+local-dns.noridev.moe
 local.sufly.top
 localbrowser.com
 localdomain.ws
@@ -18942,7 +18942,6 @@ logging-in.co.cc
 login-lawviewfile-krudyslaws.net
 login-shareafile-ofelegant-additions.net
 login.911s5.net
-login.bostoncareercounselor.com
 login.cmnjl.com
 login.dynamicdns.biz
 login.quiz-me.org
@@ -19450,9 +19449,6 @@ mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
 mathide.co.cc
 mathisawesome.lol
-mathisl.ife.bostoncareercounselor.com
-mathislif.e.bostoncareercounselor.com
-mathislife.bostoncareercounselor.com
 mathisveryfun.theworkpc.com
 mathkids.info
 mathlearning.tech
@@ -19752,7 +19748,6 @@ mikeguide.com
 mikewaddick.com
 mikeyur.com
 mikrobill.dns-cloud.net
-mikrotikvpn.help
 miksa.info
 miku.hair
 miku.hair.cdn.cloudflare.net
@@ -20758,6 +20753,7 @@ net4ebur.fra1.digitaloceanspaces.com
 neta.a-desg.cc
 netapult.net
 netatwork.info
+netaver.my.id
 netbird.io
 netbrute.co.cc
 netcat.one
@@ -21349,7 +21345,6 @@ now-only.co.cc
 now-want.co.cc
 now.telproxy.co.cc
 nowcache.com
-nowgg.cfd
 nowhiteflags.xyz
 nowin.info
 noworry.info
@@ -22486,6 +22481,7 @@ peer2profit.in
 peets.pro
 pegasusdirectory.com
 pehw.com
+peiqiangw.com
 peiqianjc.com
 pekpekao.co.cc
 penaar.co.cc
@@ -24146,7 +24142,6 @@ proxyart.com
 proxyasaservice.com
 proxyasbestos.co.cc
 proxyassault.com
-proxyauthority.com
 proxyaviation.com
 proxyaware.com
 proxyaway.4mg.com
@@ -24801,6 +24796,7 @@ proxyrola.learntechnologyapp.com
 proxyroll.cn
 proxyroll.com
 proxyroller.com
+proxyrooms.com
 proxyroot.com
 proxyrotator.com
 proxyroute.com
@@ -26651,7 +26647,6 @@ sbuproxy.co.cc
 sby-doh.limotelu.org
 sc-aff.cc
 sc-dessmann.com
-sc.ienceislife.bostoncareercounselor.com
 sc2build.ru
 scalprox.co.cc
 scalpsolution.co.cc
@@ -29221,7 +29216,6 @@ surfmap.info
 surfmarvel.co.cc
 surfmask.co.cc
 surfmasters.co.cc
-surfmate.info
 surfmaui.co.cc
 surfmax.co.cc
 surfmaze.co.cc
@@ -29991,7 +29985,6 @@ thelastempire.easterndns.com
 thelastlovers.com
 them-become.co.cc
 themaser.com
-themathoffun.xyz
 themboth.co.cc
 theme.basic.voomi.com
 themebm.com
@@ -31125,7 +31118,6 @@ unban.in
 unban.us
 unbanned.net
 unbeatable.co.in
-unbeatable.in
 unbelievablefast.co.cc
 unbind.us
 unbl0ck.com
@@ -32753,6 +32745,7 @@ vpni.lol
 vpnid.lol
 vpnifyapp.com
 vpnifyultra.xyz
+vpnimus.com
 vpnincloud.com
 vpnindex.net
 vpnindia.help
@@ -32843,7 +32836,6 @@ vpnproxy.site
 vpnproxymaster.app
 vpnproxymaster.com
 vpnproxyspeed.help
-vpnpulya.com
 vpnraketa.com
 vpnranks.com
 vpnrapid-info.tk
@@ -32906,6 +32898,7 @@ vpnunlimited.help
 vpnunlimitedapp.com
 vpnuse.com
 vpnv.cc
+vpnv2ray.com
 vpnv6.com
 vpnventure.xyz
 vpnvip.com
@@ -36934,6 +36927,7 @@ www.funrage.com
 www.funrisk.com
 www.funtopic.info
 www.furiousness.com
+www.furniturelanddirect.com
 www.fusionweb.info
 www.fusn.info
 www.futureniche.com
@@ -37760,7 +37754,6 @@ www.ihaspizza.com
 www.ihatefilters.com
 www.ihatefilters.info
 www.ihavegems.com
-www.ihavenoshame.com
 www.ihe.in
 www.ihidden.com
 www.ihide.info
@@ -40635,7 +40628,6 @@ www.proxyrent.com
 www.proxyresource.org
 www.proxyresources.com
 www.proxyreview.net
-www.proxyring.com
 www.proxyrio.com
 www.proxyriver.com
 www.proxyroad.com
@@ -41177,7 +41169,6 @@ www.ri.la
 www.rib7.com
 www.ricecake.info
 www.richlike.com
-www.richworld.ru
 www.ricr.com
 www.riderless.com
 www.ridiculess.com
@@ -42315,7 +42306,6 @@ www.surfland.info
 www.surflife.info
 www.surflight.tk
 www.surfmap.info
-www.surfmate.info
 www.surfmenow.com
 www.surfmo.com
 www.surfmoo.com
@@ -42879,7 +42869,6 @@ www.uck.in
 www.udaip.com
 www.udam.info
 www.udit.info
-www.uf2.org
 www.ufjk.com
 www.ufk.in
 www.ufocamp.com
@@ -44412,7 +44401,6 @@ xhj123.xyz
 xhj1314.com
 xhj777.com
 xhjpro.com
-xholgm.top
 xianchengzhi.cn
 xianmfenglinktools.com
 xianxinhn.xyz
@@ -44915,6 +44903,7 @@ youproxytube.com
 your-anonym-ip.czechian.net
 your-dns.run
 your-freedom.de
+your-freedom.net
 your-proxy.com
 your-proxysurfla1.tk
 your-trip.co.cc
