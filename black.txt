@@ -2894,6 +2894,7 @@ anonworks.com
 anonx.net
 anony-surf.com
 anonycat.com
+anonyfi.com
 anonym-island.talk4fun.net
 anonym-surf.wz.cz
 anonym-surfen.ws
@@ -3413,6 +3414,7 @@ askunix.com
 askunix.net
 askunix.org
 aslamovnl.duckdns.org
+asleep.zhangmuru.com
 aslproxy.wordpress.com
 asmatx.co.cc
 asmsp.com
@@ -3638,7 +3640,6 @@ avovpn.live
 avovpn.lol
 avovpn.net
 avovpn.quest
-avovpn.site
 avovpnbot.info
 avpn.online
 avpn.win
@@ -6859,6 +6860,7 @@ coyi.info
 coyr.com
 cpanote.com
 cpct.net
+cppcoding.site
 cproxy.com
 cpru.dolbankoinc.lol
 cpt01.dnscry.pt
@@ -10047,6 +10049,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -14036,7 +14039,6 @@ gettwifi.com
 getu7nblocksite.tk
 getunblocked.com
 getuserapp.net
-getusvpn.com
 getvpn.info
 getvpn.name
 getvpngn.com
@@ -14834,6 +14836,7 @@ hahnjo.de
 hahwugqe.com
 hai913.com
 hai915.com
+haidecihang.cn
 haihu-purokisi-2.easterndns.com
 hailtolucifer.co.cc
 haioujiasu.com
@@ -14977,6 +14980,7 @@ head-college.co.cc
 headingoutoproxy.co.cc
 headproxy.com
 headsdns.yurigamma.org
+heala.cn
 health-caremarketing.co.cc
 health-diet-usa.co.cc
 health-drink.co.cc
@@ -16364,6 +16368,7 @@ ikuuu.top
 ikww.com
 il.packet.me.uk
 ilcha.ru
+ilikehomework.ftp.sh
 iliketosurf.com
 ilikeyourhair.com
 ilink-a.com
@@ -17497,7 +17502,6 @@ justunblockit.com
 justvpn.net
 justwant.info
 justwatch.info
-jutblnlp.com
 juteforex.co.cc
 jutjut.com
 juuks.com
@@ -18218,7 +18222,6 @@ kuailianvpn123.com
 kuailianvsvpn.com
 kuailianvv.com
 kuailianworld.org.cn
-kuailianx.com
 kuailiian.com
 kuailkian.com
 kuaimiaojiasu.com
@@ -19461,7 +19464,6 @@ mathhome.info
 mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
 mathide.co.cc
-mathisawesome.lol
 mathisveryfun.theworkpc.com
 mathkids.info
 mathlearning.tech
@@ -21826,6 +21828,7 @@ onlinestreamed.co.cc
 onlinesurf.co.cc
 onlinesurfing.cn
 onlinevpn.app
+onlinevpn.org
 only-drive.co.cc
 only-due.co.cc
 only-get.co.cc
@@ -26378,6 +26381,7 @@ runningsilent.com
 runproxy.com
 runsly.com
 runthrough.info
+runvpn.org
 rusa.loan
 rushproxy.co.cc
 rushproxy.com
@@ -28011,6 +28015,7 @@ soursforex.co.cc
 south.clean.abrdns.com
 southpo.lo.aar.apolinarski.pl
 southway.co.cc
+sova-vpn.info
 sova-vpn.lat
 sovavpn.biz
 soverin.shop
@@ -33013,7 +33018,6 @@ vsphone.com
 vsrv15195.customer.xenway.de
 vst-sh-se.mooo.com
 vstkp.click
-vtbimdkh.com
 vtcuong.site
 vthiawvu.com
 vtunnel.biz
@@ -34754,7 +34758,6 @@ www.autolanka.org
 www.automaticspeed.com
 www.autopartsfast.info
 www.autoperiod.com
-www.autoregistration.ru
 www.auugh.com
 www.auxo.info
 www.avalancher.net
@@ -40670,7 +40673,6 @@ www.proxyrent.com
 www.proxyresource.org
 www.proxyresources.com
 www.proxyreview.net
-www.proxyring.com
 www.proxyrio.com
 www.proxyriver.com
 www.proxyroad.com
