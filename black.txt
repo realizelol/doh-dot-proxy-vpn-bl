@@ -965,7 +965,6 @@
 5-188-124-13.sslip.io
 5-188-124-13.traefik.me
 5-8.us
-5.thetravelingtourguide.com
 500000.info
 501w.net
 502cloud.top
@@ -4909,6 +4908,7 @@ blyt.info
 bmetrics.org
 bmext1static.b-cdn.net
 bmgcssi.com
+bmjwk.cn
 bmksmmb.cn
 bmqan2static.b-cdn.net
 bmuforex.co.cc
@@ -9248,6 +9248,7 @@ dns.rasks.ru
 dns.rawalker.co.nz
 dns.rayanbab.com
 dns.rbn.gr
+dns.reaslity.com
 dns.reckoningslug.name
 dns.redhosting.com.ar
 dns.redlinelabs.io
@@ -9288,6 +9289,7 @@ dns.safeith.com
 dns.safesurfer.co.nz
 dns.sainternet.xyz
 dns.sakuraseasons.com
+dns.sales-kbr.online
 dns.saneaki.com
 dns.sarak.as
 dns.sarakas.net
@@ -10049,7 +10051,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -11137,7 +11138,6 @@ empaya.com
 emprator.blogsky.com
 emuforex.co.cc
 emveretarcon.co.cc
-en-proxy.com
 enableprivacy.com
 enclosr.co
 enclypt.com
@@ -11416,7 +11416,6 @@ exg7xhdl.com
 exhibitforex.co.cc
 exhibitionsvpn.xyz
 exila.info
-exis.info
 existing-theories.co.cc
 exit1.torproxy.org
 exittraffichits.com
@@ -14087,6 +14086,7 @@ ghostproxies.net
 ghostproxy.eu
 ghostproxy2.com
 ghostwolf.info
+ghproxy.io
 ghuforex.co.cc
 ghyust.baodacn.cn
 ghzm.com
@@ -18800,6 +18800,7 @@ listbesthosting.co.cc
 liste.1w3.de
 liste.proxy.free.fr
 listed.zxq.net
+listening.chinapoem.org
 listfast.info
 listmmo.com
 listofproxies.com
@@ -19098,6 +19099,7 @@ luckyzhide.co.cc
 lufthansiass.co.cc
 luis-suarez.co.cc
 luispro.com
+lukscasino-479-tr.xyz
 lukscasino-542-tr.xyz
 lumaay.ru
 lumenroutevpnsite.com
@@ -20720,6 +20722,7 @@ needs-chick.co.cc
 needsurf.co.cc
 needsurfspeed.co.cc
 neej.org
+neelproxy.com
 neibu.911s5.net
 neiroproxy.com
 nekobox.tools
@@ -21465,7 +21468,6 @@ nsnacho.sytes.net
 nsocks.net
 nsown.com
 nstabiology.org
-ntdll.xyz
 nthelead.com
 nthlink.com
 nthu.cc
@@ -24801,7 +24803,6 @@ proxyregger.co.cc
 proxyrelay.com
 proxyrent.com
 proxyrepublic.com
-proxyresource.org
 proxyresources.com
 proxyreview.net
 proxyrich.co.cc
@@ -26225,6 +26226,7 @@ rocket-launch.info
 rocketbay.info
 rocketcloud.info
 rocketjiasu.net
+rocketprox.com
 rocketproxy.net
 rocketsurf.net
 rocketube.online
@@ -33650,6 +33652,7 @@ witopia.com
 witopia.net
 witopiavpn.com
 wivpn.help
+wizardgain.com
 wjpiwixm.com
 wkccp.com
 wkor3yiac4.com
@@ -34758,6 +34761,7 @@ www.autolanka.org
 www.automaticspeed.com
 www.autopartsfast.info
 www.autoperiod.com
+www.autoregistration.ru
 www.auugh.com
 www.auxo.info
 www.avalancher.net
@@ -39521,6 +39525,7 @@ www.paddle-in.info
 www.pagegoo.com
 www.pagehot.com
 www.pagemod.com
+www.pageprivacy.com
 www.pageproxy.com
 www.pageworld.info
 www.pakistanyoutube.com
@@ -40673,6 +40678,7 @@ www.proxyrent.com
 www.proxyresource.org
 www.proxyresources.com
 www.proxyreview.net
+www.proxyring.com
 www.proxyrio.com
 www.proxyriver.com
 www.proxyroad.com
@@ -44444,6 +44450,7 @@ xgear.us
 xgirls.info
 xgndgeyn.com
 xgxi.com
+xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 xhide.ws
 xhila.com
 xhj123.xyz
